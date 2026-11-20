@@ -16,7 +16,7 @@ def medir_tiempo(func):
 
         horas = int(tiempo_transcurrido // 3600)
         minutos = int((tiempo_transcurrido % 3600) // 60)
-        segundos = tiempo_transcurrido % 60
+        # segundos = tiempo_transcurrido % 60
 
         horas_name = "horas" if horas != 1 else "hora"
         minutos_name = "minutos" if minutos != 1 else "minuto"
