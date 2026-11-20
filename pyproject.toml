@@ -3,13 +3,9 @@ name = "funcionarios-publicos"
 version = "0.2.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Michael Suárez", email = "a20180264@pucp.edu.pe" }
-]
+authors = [{ name = "Michael Suárez", email = "a20180264@pucp.edu.pe" }]
 requires-python = ">=3.11"
-dependencies = [
-    "scrapy>=2.19.0",
-]
+dependencies = ["scrapy>=2.19.0"]
 
 [project.scripts]
 funcionarios-publicos = "funcionarios_publicos:main"
@@ -17,3 +13,16 @@ funcionarios-publicos = "funcionarios_publicos:main"
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["ruff>=0.17.3"]
+
+[tool.ruff.lint]
+select = ["F", "I", "E"]
+ignore = ["E501"]
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+tag_format = "v$version"
+version_scheme = "pep440"
+version_provider = "uv"
